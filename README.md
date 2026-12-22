@@ -6,11 +6,14 @@ A LÖVE 2D world editor for alpha builds of Minecraft Pocket Edition that edits 
 
 A LÖVE 11 app for editing Minecraft Pocket Edition alpha worlds.
 
-## How to run
-1. Install LÖVE 11.
-2. Put main.lua in its own folder.
-3. Drag that folder onto love.exe, or run `love foldername`.
-4. If your worlds aren't listed, drag your minecraftWorlds folder onto the window.
+## How to Run
+1. Download the latest `.zip` from the **Releases** page.
+2. Extract the whole folder.
+3. Double-click the `.exe` to start the editor.
+4. Close Minecraft, then select your world.
+5. Make your changes and click **Save world**.
+
+**Back up your world before editing.**
 
 ## Features
 - Change world name, gamemode, time and spawn point
@@ -18,13 +21,13 @@ A LÖVE 11 app for editing Minecraft Pocket Edition alpha worlds.
 - Create new worlds (experimental)
 
 ## Compatibility
-The first version was tested with MCPE 0.5.0 on Ninecraft.
+The first version was tested with MCPE 0.5.0.
 Versions 0.2.0 to 0.8.1 are the target but are untested.
 Newer features are untested too.
 
 **Back up your worlds before editing.**
 
-## Android
-Android port coming soon.
+## Android?
+An Android version is planned but not yet available.
 
 Not affiliated with Mojang or Microsoft.
