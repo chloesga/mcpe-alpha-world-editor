@@ -20,6 +20,12 @@ A LÖVE 11 app for editing Minecraft Pocket Edition alpha worlds.
 - Edit health, position and inventory
 - Create new worlds (experimental)
 
+## Screenshots
+![App screenshot](1.png)
+![App screenshot](2.png)
+![App screenshot](3.png)
+
+
 ## Compatibility
 The first version was tested with MCPE 0.5.0.
 Versions 0.2.0 to 0.8.1 are the target but are untested.
